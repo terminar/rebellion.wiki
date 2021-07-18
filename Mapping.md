@@ -2,8 +2,11 @@
 
 * If you don't have a working rebellion installation please download it from https://github.com/terminar/rebellion/releases/download/Alpha2/rebellion-alpha2.zip
 * On MacOS: the Alpha2 may have a bug, please execute
+
 `install_name_tool -change @rpath/librebellion.dylib librebellion.dylib rebellion_host`
+
 `chmod 755 ./rebellion_host`
+
 in the extracted folder where you find the 'rebellion_host' executable. If you have problems contact me. I'll fix the problems within the next alpha.
 
 * Check the configuration file if the device you want to use it the only device
